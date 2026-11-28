@@ -3,56 +3,42 @@
 </div>
 
 <p align="center">
-  <img src="assets/tech-stack.svg" alt="Python, LaTeX, Jupyter, C++, Linux, Debian, pandas, NumPy, SciPy, Git" width="620"/>
-</p>
-
-<p align="center">
-  <img src="assets/dot.svg" width="10" height="10" alt=""/> <b>CURRENTLY LEARNING</b> — Data Science @ GCI World 2026 (University of Tokyo) · AI for Science
+  <img src="assets/tech-stack-ds.svg" alt="Python, C++, Jupyter, LaTeX, Linux, NumPy, SciPy, pandas, Matplotlib, scikit-learn, XGBoost, LightGBM, SQL, Git, Debian" width="700"/>
 </p>
 
 > [!TIP]
 > **ABOUT ME**
 >
-> Computational physicist (UIS, degree in process). **Laureate thesis.** I build physics-based simulations and data-driven models: quantum systems with **FEM and Python**, chaotic dynamics, and **neural networks that respect physics**.
+> **Physicist — Laureate Thesis.** I build things from scratch: finite-element solvers, chaotic
+> dynamics, quantum simulations and physics-grounded machine learning. Strong mathematical
+> foundations, a deep love for technology, and a physicist's instinct for not fooling myself.
 >
-> Currently in **GCI World 2026 — Data Science at the University of Tokyo**. Self-taught in Python, Linux, LaTeX and C++; always building and learning.
->
-> **Laureate thesis · 398 h certified teaching · 6 projects · GCI World 2026**
+> Currently deepening my craft in **Data Science at GCI World (University of Tokyo)** — supervised
+> and unsupervised learning, feature engineering, model evaluation and SQL.
 
-> [!NOTE]
-> **EXPERIENCE & EDUCATION**
->
-> **Experience**
-> - **Teaching Assistant & Tutor — UIS (2024–2026).** SEA-MIDAS: 398 h of tutoring in Thermodynamics and Physics I–III. Private tutoring in math and physics since 2019.
-> - **Teaching Assistant in Mathematics — Colegio Centro de Comercio (2017).** 80 h of supervised practice.
->
-> **Education**
-> - **BSc in Physics — Universidad Industrial de Santander** (degree in process).
-> - **Laureate thesis:** *Effect of a donor impurity on the optoelectronic properties of a linear quantum dot chain.*
-> - **GCI World 2026 — Data Science, University of Tokyo** (in progress).
->
-> **Self-taught**
-> - Python, Linux, LaTeX, C++ and scientific computing — learned through independent projects and self-study.
->
-> **Recognition & certificates**
-> - Laureate thesis — UIS, 2026.
-> - Talk at XXX Congreso Nacional de Física (2025).
-> - SEA-MIDAS certificate — 398 h (2024–2026).
-> - GCI World 2026 — Data Science (in progress).
+---
 
-> [!TIP]
-> **PROJECTS**
->
-> - **Thesis — quantum dot chain (GaAs/AlGaAs).** FEM simulation of a donor impurity in a five-dot chain under an electric field: level structure, anticrossings and absorption.
-> - **Physics-informed neural networks (PINNs/HNN).** JAX/GPU models for physics-constrained learning and chaotic dynamics (pendulum).
-> - **Double pendulum & chaos.** Phase space, bifurcation and sensitivity to initial conditions, with numerical integration and animations.
-> - **Meteorological data analysis.** Arduino weather station: atmospheric pressure time series (2023), cleaning, trends and visualization (Thermodynamics).
-> - **Quantum simulations.** Wave packet dynamics, finite potential well and hydrogen atom (radial functions/orbitals).
-> - **Parallel Monte Carlo — charged ring.** Electric field of a charged ring via Monte Carlo integration with parallelization (C++/Python).
+### Laureate Thesis — Quantum Dot Chain
+
+Optoelectronic properties of a five-dot GaAs/AlGaAs quantum dot chain with a donor impurity under
+an electric field: energy spectrum, anticrossings, localization and optical absorption.
+
+- **Reproducible code & data** — [quantum-dot-chain-impurity](https://github.com/danielparra2/quantum-dot-chain-impurity)
+- **Thesis document (LaTeX · PDF)** — [Tesis-Pregrado-UIS-Puntos-Cuanticos](https://github.com/danielparra2/Tesis-Pregrado-UIS-Puntos-Cuanticos)
+
+### Selected Simulations
+
+| Repository | Focus | Methods & stack |
+|---|---|---|
+| [double-pendulum-chaos](https://github.com/danielparra2/double-pendulum-chaos) | Chaotic dynamics, sensitivity and a fractal flip-time map | Python · RK4 · Poincaré sections |
+| [2d-hydrogen-atom-hydrogenic-impurity](https://github.com/danielparra2/2d-hydrogen-atom-hydrogenic-impurity) | 2D hydrogen atom and GaAs donor impurity orbitals | Python · P2 finite elements · SciPy |
+| [double-cone-paradox](https://github.com/danielparra2/double-cone-paradox) | Uphill-rolling double cone: analytical model vs. experiment | Python · RK4 · video tracking |
+| [electric-field-finite-shapes](https://github.com/danielparra2/electric-field-finite-shapes) | Electric field of finite charge distributions | Python · Gauss–Legendre quadrature |
+| [simple-pendulum-phase-portrait](https://github.com/danielparra2/simple-pendulum-phase-portrait) | Hamiltonian phase portrait: libration vs. rotation | Python · RK4 |
 
 > [!IMPORTANT]
 > **CONTACT**
 >
-> - **Email:** [sasukeda25@gmail.com](mailto:sasukeda25@gmail.com)
+> - **Email:** [dparra.physics@gmail.com](mailto:dparra.physics@gmail.com)
 > - **GitHub:** [@danielparra2](https://github.com/danielparra2)
 > - Open to junior data science and AI-for-Science roles.
