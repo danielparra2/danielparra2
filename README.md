@@ -6,18 +6,13 @@
   <img src="assets/tech-stack-ds.svg" alt="Python, C++, Jupyter, LaTeX, Linux, NumPy, SciPy, pandas, Matplotlib, scikit-learn, XGBoost, LightGBM, SQL, Git, Debian" width="700"/>
 </p>
 
-> [!TIP]
-> **ABOUT ME**
->
-> **Hi, I'm Daniel!** I'm a **Physicist graduated with honors (Laureate Thesis)**, deeply
-> passionate about physics, mathematics and technology. I love understanding how the universe
-> works and bringing physical systems to life through code and numerical simulations.
->
-> Alongside my physics background, I'm growing as a **Data Scientist** at **GCI World
-> (University of Tokyo)** — combining scientific rigor with machine learning, feature
-> engineering and data-driven problem solving.
->
-> Below you'll find my laureate thesis and a selection of the simulations and projects I've built.
+### ⚛️ About me
+
+**Hi, I'm Daniel — a lover of knowledge and a physicist who thinks in equations and builds in
+code.** Laureate thesis in quantum physics, a serious love for math, and a restless need to
+understand how things really work. Today I'm turning that curiosity into **data science** at
+GCI World (University of Tokyo), mixing physics-grade rigor with machine learning. Here are
+some of my works — the thesis and the projects where the real work lives.
 
 ---
 
