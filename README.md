@@ -9,12 +9,15 @@
 > [!TIP]
 > **ABOUT ME**
 >
-> **Physicist — Laureate Thesis.** I build things from scratch: finite-element solvers, chaotic
-> dynamics, quantum simulations and physics-grounded machine learning. Strong mathematical
-> foundations, a deep love for technology, and a physicist's instinct for not fooling myself.
+> **Hi, I'm Daniel!** I'm a **Physicist graduated with honors (Laureate Thesis)**, deeply
+> passionate about physics, mathematics and technology. I love understanding how the universe
+> works and bringing physical systems to life through code and numerical simulations.
 >
-> Currently deepening my craft in **Data Science at GCI World (University of Tokyo)** — supervised
-> and unsupervised learning, feature engineering, model evaluation and SQL.
+> Alongside my physics background, I'm growing as a **Data Scientist** at **GCI World
+> (University of Tokyo)** — combining scientific rigor with machine learning, feature
+> engineering and data-driven problem solving.
+>
+> Below you'll find my laureate thesis and a selection of the simulations and projects I've built.
 
 ---
 
@@ -36,9 +39,14 @@ an electric field: energy spectrum, anticrossings, localization and optical abso
 | [electric-field-finite-shapes](https://github.com/danielparra2/electric-field-finite-shapes) | Electric field of finite charge distributions | Python · Gauss–Legendre quadrature |
 | [simple-pendulum-phase-portrait](https://github.com/danielparra2/simple-pendulum-phase-portrait) | Hamiltonian phase portrait: libration vs. rotation | Python · RK4 |
 
-> [!IMPORTANT]
-> **CONTACT**
->
-> - **Email:** [dparra.physics@gmail.com](mailto:dparra.physics@gmail.com)
-> - **GitHub:** [@danielparra2](https://github.com/danielparra2)
-> - Open to junior data science and AI-for-Science roles.
+---
+
+### Let's connect
+
+<img src="assets/naruto.png" width="130" align="right" alt="Naruto pointing"/>
+
+Thanks for stopping by! If you want to collaborate, talk physics & data, or just say hi —
+I'm always up for it.
+
+📧 [dparra.physics@gmail.com](mailto:dparra.physics@gmail.com) &nbsp;·&nbsp;
+💻 [@danielparra2](https://github.com/danielparra2)
