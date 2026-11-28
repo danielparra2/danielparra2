@@ -6,13 +6,14 @@
   <img src="assets/tech-stack-ds.svg" alt="Python, C++, Jupyter, LaTeX, Linux, NumPy, SciPy, pandas, Matplotlib, scikit-learn, XGBoost, LightGBM, SQL, Git, Debian" width="700"/>
 </p>
 
-### ⚛️ About me
+<div align="center">
 
-**Hi, I'm Daniel — a lover of knowledge and a physicist who thinks in equations and builds in
-code.** Laureate thesis in quantum physics, a serious love for math, and a restless need to
-understand how things really work. Today I'm turning that curiosity into **data science** at
-GCI World (University of Tokyo), mixing physics-grade rigor with machine learning. Here are
-some of my works — the thesis and the projects where the real work lives.
+## ⚛️ $\color{#F0883E}{\textsf{\textbf{ABOUT ME}}}$
+
+**Hi, I'm Daniel — a lover of knowledge and a physicist who thinks in equations and builds in code.**<br/>
+Laureate thesis in quantum physics, a serious love for math, and a restless need to understand how things really work. Today I'm turning that curiosity into **data science** at GCI World (University of Tokyo), mixing physics-grade rigor with machine learning. Here are some of my works:
+
+</div>
 
 ---
 
