@@ -8,7 +8,7 @@
 
 <div align="center">
 
-### ⚛️ $\LARGE\color{#F0883E}{\textbf{ABOUT ME}}$
+### ⚛️ $\Huge\color{#F0883E}{\textbf{ABOUT ME}}$
 
 **Hi, I'm Daniel — a lover of knowledge and a physicist who thinks in equations and builds in code.** Laureate thesis in quantum physics, a serious love for math, and a restless need to understand how things really work. Today I'm turning that curiosity into **data science** at GCI World (University of Tokyo), mixing physics-grade rigor with machine learning. Here are some of my works:
 
@@ -16,7 +16,7 @@
 
 ---
 
-#### $\color{#F0883E}{\textbf{Laureate Thesis — Quantum Dot Chain}}$
+#### Laureate Thesis — Quantum Dot Chain
 
 Optoelectronic properties of a five-dot GaAs/AlGaAs quantum dot chain with a donor impurity under
 an electric field: energy spectrum, anticrossings, localization and optical absorption.
@@ -24,9 +24,7 @@ an electric field: energy spectrum, anticrossings, localization and optical abso
 - **Reproducible code & data** — [quantum-dot-chain-impurity](https://github.com/danielparra2/quantum-dot-chain-impurity)
 - **Thesis document (LaTeX · PDF)** — [Tesis-Pregrado-UIS-Puntos-Cuanticos](https://github.com/danielparra2/Tesis-Pregrado-UIS-Puntos-Cuanticos)
 
----
-
-#### $\color{#F0883E}{\textbf{Selected\ Simulations}}$
+#### Selected Simulations
 
 A few simulations I built from scratch:
 
@@ -40,7 +38,7 @@ A few simulations I built from scratch:
 
 ---
 
-#### $\color{#F0883E}{\textbf{Let's Connect}}$
+#### Let's Connect
 
 <img src="assets/naruto.png" width="130" align="right" alt="Naruto pointing"/>
 
