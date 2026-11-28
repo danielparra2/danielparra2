@@ -33,9 +33,9 @@ A few simulations I built from scratch:
 | Repository | What was studied |
 |---|---|
 | [2d-hydrogen-atom-hydrogenic-impurity](https://github.com/danielparra2/2d-hydrogen-atom-hydrogenic-impurity) | 2D hydrogen atom and GaAs donor impurity orbitals |
-| [simple-pendulum-phase-portrait](https://github.com/danielparra2/simple-pendulum-phase-portrait) | Hamiltonian phase portrait: libration vs. rotation |
-| [electric-field-finite-shapes](https://github.com/danielparra2/electric-field-finite-shapes) | Electric field of finite charge distributions |
-| [double-pendulum-chaos](https://github.com/danielparra2/double-pendulum-chaos) | Chaotic dynamics, sensitivity and a fractal flip-time map |
+| [real-pendulum](https://github.com/danielparra2/real-pendulum) | The real pendulum: amplitude-dependent period, libration vs. rotation |
+| [beyond-gauss](https://github.com/danielparra2/beyond-gauss) | Finite-shape electric fields, where Gauss's infinite idealizations break |
+| [double-pendulum-chaos](https://github.com/danielparra2/double-pendulum-chaos) | From order to chaos: 0.001 rad is enough |
 | [double-cone-paradox](https://github.com/danielparra2/double-cone-paradox) | Uphill-rolling double cone: analytical model vs. experiment |
 
 ---
