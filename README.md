@@ -28,6 +28,8 @@ an electric field: energy spectrum, anticrossings, localization and optical abso
 
 #### $\color{#F0883E}{\textbf{Selected Simulations}}$
 
+A few simulations I built from scratch:
+
 | Repository | Focus | Methods & stack |
 |---|---|---|
 | [double-pendulum-chaos](https://github.com/danielparra2/double-pendulum-chaos) | Chaotic dynamics, sensitivity and a fractal flip-time map | Python · RK4 · Poincaré sections |
