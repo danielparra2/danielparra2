@@ -21,20 +21,22 @@
 Optoelectronic properties of a five-dot GaAs/AlGaAs quantum dot chain with a donor impurity under
 an electric field: energy spectrum, anticrossings, localization and optical absorption.
 
-- **Reproducible code & data** — [quantum-dot-chain-impurity](https://github.com/danielparra2/quantum-dot-chain-impurity)
-- **Thesis document (LaTeX · PDF)** — [Tesis-Pregrado-UIS-Puntos-Cuanticos](https://github.com/danielparra2/Tesis-Pregrado-UIS-Puntos-Cuanticos)
+| Repository | Contents |
+|---|---|
+| [quantum-dot-chain-impurity](https://github.com/danielparra2/quantum-dot-chain-impurity) | Reproducible code & data (energy spectra, optical absorption) |
+| [Tesis-Pregrado-UIS-Puntos-Cuanticos](https://github.com/danielparra2/Tesis-Pregrado-UIS-Puntos-Cuanticos) | Thesis document (LaTeX · PDF) |
 
 #### Selected Simulations
 
 A few simulations I built from scratch:
 
-| Repository | Focus | Methods & stack |
-|---|---|---|
-| [double-pendulum-chaos](https://github.com/danielparra2/double-pendulum-chaos) | Chaotic dynamics, sensitivity and a fractal flip-time map | Python · RK4 · Poincaré sections |
-| [2d-hydrogen-atom-hydrogenic-impurity](https://github.com/danielparra2/2d-hydrogen-atom-hydrogenic-impurity) | 2D hydrogen atom and GaAs donor impurity orbitals | Python · P2 finite elements · SciPy |
-| [double-cone-paradox](https://github.com/danielparra2/double-cone-paradox) | Uphill-rolling double cone: analytical model vs. experiment | Python · RK4 · video tracking |
-| [electric-field-finite-shapes](https://github.com/danielparra2/electric-field-finite-shapes) | Electric field of finite charge distributions | Python · Gauss–Legendre quadrature |
-| [simple-pendulum-phase-portrait](https://github.com/danielparra2/simple-pendulum-phase-portrait) | Hamiltonian phase portrait: libration vs. rotation | Python · RK4 |
+| Repository | What was studied |
+|---|---|
+| [2d-hydrogen-atom-hydrogenic-impurity](https://github.com/danielparra2/2d-hydrogen-atom-hydrogenic-impurity) | 2D hydrogen atom and GaAs donor impurity orbitals |
+| [simple-pendulum-phase-portrait](https://github.com/danielparra2/simple-pendulum-phase-portrait) | Hamiltonian phase portrait: libration vs. rotation |
+| [electric-field-finite-shapes](https://github.com/danielparra2/electric-field-finite-shapes) | Electric field of finite charge distributions |
+| [double-pendulum-chaos](https://github.com/danielparra2/double-pendulum-chaos) | Chaotic dynamics, sensitivity and a fractal flip-time map |
+| [double-cone-paradox](https://github.com/danielparra2/double-cone-paradox) | Uphill-rolling double cone: analytical model vs. experiment |
 
 ---
 
