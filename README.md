@@ -24,6 +24,8 @@ an electric field: energy spectrum, anticrossings, localization and optical abso
 - **Reproducible code & data** — [quantum-dot-chain-impurity](https://github.com/danielparra2/quantum-dot-chain-impurity)
 - **Thesis document (LaTeX · PDF)** — [Tesis-Pregrado-UIS-Puntos-Cuanticos](https://github.com/danielparra2/Tesis-Pregrado-UIS-Puntos-Cuanticos)
 
+---
+
 #### $\color{#F0883E}{\textbf{Selected Simulations}}$
 
 | Repository | Focus | Methods & stack |
