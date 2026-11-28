@@ -26,7 +26,11 @@ an electric field: energy spectrum, anticrossings, localization and optical abso
 
 ---
 
+<div align="left">
+
 #### $\color{#F0883E}{\textbf{Selected Simulations}}$
+
+</div>
 
 A few simulations I built from scratch:
 
@@ -49,17 +53,3 @@ I'm always up for it.
 
 📧 [dparra.physics@gmail.com](mailto:dparra.physics@gmail.com) &nbsp;·&nbsp;
 💻 [@danielparra2](https://github.com/danielparra2)
-
----
-
-VER1T $\color{#F0883E}{\textbf{Selected Simulations}}$
-
-VER2T $\color{#F0883E}{\textbf{Selected Projects}}$
-
-VER3T $\color{#F0883E}{\textbf{Simulations}}$
-
-VER4T $\color{#F0883E}{\textbf{Selected Simulations — Highlights}}$
-
-VER5T $\color{#F0883E}{\textbf{Featured Simulations}}$
-
-VER6T $\color{#F0883E}{\textbf{Selected-Simulations}}$
